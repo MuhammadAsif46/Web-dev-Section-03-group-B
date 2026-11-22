@@ -1,0 +1,42 @@
+/* h1{
+    background-color: yellow;
+}
+
+h2{
+    background-color: yellow;
+}
+
+p {
+   background-color: yellow;
+} */
+/* 
+body {
+    background-color: red;
+} */
+
+/* *{
+    color: red;
+} */
+
+
+/* h1, h2, p{
+    background-color: yellow;
+} */
+
+/* h2{
+    background-color: yellow;
+} */
+
+/* p {
+   background-color: yellow;
+} */
+
+
+.section{
+    background-color: orange;
+    color: aqua;
+}
+
+#parent{
+    color: pink;
+}
