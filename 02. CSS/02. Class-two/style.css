@@ -1,0 +1,70 @@
+/* h1{
+    color: red;
+} */
+
+/* * {
+    color: red;
+} */
+
+/* .heading{
+    color: yellow;
+}
+
+#main{
+    color: purple;
+} */
+
+/* ul>li>h1{
+    color: green;
+} */
+
+
+/* *{
+    color: red;
+}
+
+h1{
+    color: yellow;
+}
+
+.abc{
+    color: pink;
+}
+
+#xyz{
+    color: purple;
+} */
+
+/* #xyz{
+    color: aqua;
+}
+
+.abc{
+    color: orange;
+}
+
+
+h1{
+    color: blue !important;
+}
+
+
+*{
+    color: green;
+} */
+
+
+
+/* Important  */
+/* ID */
+/* Class */
+/* type */
+/* universal */
+
+
+h1{
+    /* color: greenyellow; */
+    /* color: #999999; */
+    color: yellow; /* 0 - 255 */
+    background-color: black;
+}
