@@ -1,0 +1,38 @@
+@font-face{
+    font-family: 'bahria';
+    src: url('fonts/EduVICWANTHand-Regular.ttf');
+}
+
+.heading{
+    font-family: sans-serif;
+    font-size: 100px;   
+    color: #00d9cc;
+    text-transform: capitalize;
+}
+
+.para{
+    font-family: 'bahria';
+    /* font-size: 200px; */
+    line-height: 25px;
+    /* letter-spacing: 2px; */
+    word-spacing: 20px;
+}
+
+.col{
+    font-weight: bold;
+    font-style: italic;
+    text-decoration: underline;
+    text-align: center;
+    background-color: aqua;
+}
+
+
+a{
+    text-decoration: none;
+    text-align: center;
+    background-color: red;
+}
+
+p{
+    text-indent: 100px;
+}
