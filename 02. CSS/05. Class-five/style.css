@@ -1,0 +1,87 @@
+/* .box { */
+    /* width: 300px; */
+    /* height: 300px; */
+    /* background-color: red; */
+    /* border-width: 12px; */
+    /* border-style: dashed; */
+    /* border-color: gray; */
+    /* border: 2px solid blue; */
+    /* padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 30px;
+    padding-left: 40px; */
+    /* padding: 10px 20px 30px 40px; */
+    /* padding: 10px 10px 10px 10px; */
+    /* padding: 10px; */
+/* } */
+
+/* border-width */
+/* border-style */
+/* border-color */
+
+/* body{
+    background-color: aqua;
+}
+
+.box1{
+    border: 4px solid red;
+    width: 200px;
+    height: 200px;
+    margin: 10px auto 10px auto;
+} */
+
+/* h1{
+    display: inline;
+}
+
+input{
+    display: block;
+} */
+
+
+/* li {
+    display: inline-block;
+    margin-right: 10px;
+    background-color: purple;
+    color: white;
+    width: 100px;
+    height: 50px;
+} */
+
+/*.coming-soon:hover {
+    display: none;
+} */
+
+/* 
+li {
+    display: inline;
+    margin-right: 10px;
+}
+.coming-soon {
+    visibility: hidden;
+}
+.coming-soon:hover {
+    visibility: visible;
+} */
+
+
+.box{
+    width: 300px;
+    height: 300px;
+    box-shadow: 0px 0px 20px #cccccc;
+    margin: 50px auto;
+    border-radius: 50%;
+}
+
+
+li{
+    list-style-type: decimal;
+}
+
+button{
+    background-color: red;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
